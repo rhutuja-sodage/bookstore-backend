@@ -1,0 +1,10 @@
+[{
+  "_id": "seed-r1",
+  "bookId": "joy-of-minimalism",
+  "author": "John Smith",
+  "rating": 5,
+  "text": "The accordion component delivers large amounts of content in a small space through progressive disclosure. The user gets key details about the underlying content and can choose to expand that content within the constraints of the accordion.",
+  "date": {
+    "$date": "2026-06-28T00:00:00.000Z"
+  }
+}]

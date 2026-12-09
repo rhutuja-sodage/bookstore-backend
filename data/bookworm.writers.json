@@ -1,0 +1,210 @@
+[{
+  "_id": "daniel-reed",
+  "name": "Daniel Reed",
+  "slug": "daniel-reed",
+  "bio": "Daniel Reed is a writer, minimalist, and productivity coach based in San Francisco. With a passion for intentional living, Daniel has dedicated his career to helping individuals simplify their lives - one habit, one space, and one thought at a time. He is the author of The Joy of Minimalism, an acclaimed guide to decluttering both physically and mentally. His other works include Less, But Better and The Focus Reset, which have helped thousands rethink consumerism, prioritize what truly matters, and build sustainable habits for personal growth.",
+  "location": "San Francisco, USA"
+},
+{
+  "_id": "arjun-patel",
+  "name": "Arjun Patel",
+  "slug": "arjun-patel",
+  "bio": "Arjun Patel is a published author whose work spans Self-help. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "raj-patel",
+  "name": "Raj Patel",
+  "slug": "raj-patel",
+  "bio": "Raj Patel is a published author whose work spans Self-help. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "james-wright",
+  "name": "James Wright",
+  "slug": "james-wright",
+  "bio": "James Wright is a published author whose work spans Self-help. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "james-adams",
+  "name": "James Adams",
+  "slug": "james-adams",
+  "bio": "James Adams is a published author whose work spans Mystery. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "jessica-martin",
+  "name": "Jessica Martin",
+  "slug": "jessica-martin",
+  "bio": "Jessica Martin is a published author whose work spans Romance. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "laura-mitchell",
+  "name": "Laura Mitchell",
+  "slug": "laura-mitchell",
+  "bio": "Laura Mitchell is a published author whose work spans Science Fiction. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "clara-nelson",
+  "name": "Clara Nelson",
+  "slug": "clara-nelson",
+  "bio": "Clara Nelson is a published author whose work spans Mystery. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "emily-parker",
+  "name": "Emily Parker",
+  "slug": "emily-parker",
+  "bio": "Emily Parker is a published author whose work spans Children's. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "aria-stone",
+  "name": "Aria Stone",
+  "slug": "aria-stone",
+  "bio": "Aria Stone is a published author whose work spans Fantasy. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "henry-collins",
+  "name": "Henry Collins",
+  "slug": "henry-collins",
+  "bio": "Henry Collins is a published author whose work spans Historical. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "meera-kapoor",
+  "name": "Meera Kapoor",
+  "slug": "meera-kapoor",
+  "bio": "Meera Kapoor is a published author whose work spans Historical. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "rahul-verma",
+  "name": "Rahul Verma",
+  "slug": "rahul-verma",
+  "bio": "Rahul Verma is a published author whose work spans Biography. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "sofia-alvarez",
+  "name": "Sofia Alvarez",
+  "slug": "sofia-alvarez",
+  "bio": "Sofia Alvarez is a published author whose work spans Memoir. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "karan-mehta",
+  "name": "Karan Mehta",
+  "slug": "karan-mehta",
+  "bio": "Karan Mehta is a published author whose work spans Travel. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "anita-rao",
+  "name": "Anita Rao",
+  "slug": "anita-rao",
+  "bio": "Anita Rao is a published author whose work spans Cooking. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "tina-bose",
+  "name": "Tina Bose",
+  "slug": "tina-bose",
+  "bio": "Tina Bose is a published author whose work spans Children's. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "nora-ellis",
+  "name": "Nora Ellis",
+  "slug": "nora-ellis",
+  "bio": "Nora Ellis is a published author whose work spans Young Adult. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "vikram-shah",
+  "name": "Vikram Shah",
+  "slug": "vikram-shah",
+  "bio": "Vikram Shah is a published author whose work spans Comics & Graphic Novels. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "ishita-das",
+  "name": "Ishita Das",
+  "slug": "ishita-das",
+  "bio": "Ishita Das is a published author whose work spans Poetry. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "devika-menon",
+  "name": "Devika Menon",
+  "slug": "devika-menon",
+  "bio": "Devika Menon is a published author whose work spans Drama. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "dr-nikhil-sen",
+  "name": "Dr. Nikhil Sen",
+  "slug": "dr-nikhil-sen",
+  "bio": "Dr. Nikhil Sen is a published author whose work spans Science. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "marcus-hale",
+  "name": "Marcus Hale",
+  "slug": "marcus-hale",
+  "bio": "Marcus Hale is a published author whose work spans Philosophy. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "swami-anand",
+  "name": "Swami Anand",
+  "slug": "swami-anand",
+  "bio": "Swami Anand is a published author whose work spans Religion. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "pooja-sharma",
+  "name": "Pooja Sharma",
+  "slug": "pooja-sharma",
+  "bio": "Pooja Sharma is a published author whose work spans Language Learning. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "sunita-joshi",
+  "name": "Sunita Joshi",
+  "slug": "sunita-joshi",
+  "bio": "Sunita Joshi is a published author whose work spans Romance. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "aditya-kulkarni",
+  "name": "Aditya Kulkarni",
+  "slug": "aditya-kulkarni",
+  "bio": "Aditya Kulkarni is a published author whose work spans Travel. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "lakshmi-iyer",
+  "name": "Lakshmi Iyer",
+  "slug": "lakshmi-iyer",
+  "bio": "Lakshmi Iyer is a published author whose work spans Mystery. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "subrata-sen",
+  "name": "Subrata Sen",
+  "slug": "subrata-sen",
+  "bio": "Subrata Sen is a published author whose work spans Poetry. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+},
+{
+  "_id": "rohan-gupta",
+  "name": "Rohan Gupta",
+  "slug": "rohan-gupta",
+  "bio": "Rohan Gupta is a published author whose work spans Self-help. Readers appreciate the clear voice and the thoughtful, well-researched storytelling.",
+  "location": "India"
+}]

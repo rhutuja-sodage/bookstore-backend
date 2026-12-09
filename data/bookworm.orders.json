@@ -1,0 +1,60 @@
+[{
+  "_id": "seed-1",
+  "number": "BW-20261118-SEED01",
+  "userEmail": "demo@bookworm.com",
+  "placedAt": {
+    "$date": "2026-11-18T07:23:24.736Z"
+  },
+  "deliveryDate": {
+    "$date": "2026-11-23T07:23:24.736Z"
+  },
+  "lines": [
+    {
+      "bookId": "art-of-focus",
+      "title": "The Art of Focus",
+      "author": "Arjun Patel",
+      "description": "Practical guide to mastering focus and boosting productivity every day, with simple routines you can start today.",
+      "format": "Paperback",
+      "genres": [
+        "Non-fiction",
+        "Self Help"
+      ],
+      "price": 399,
+      "qty": 1,
+      "deliveryDate": {
+        "$date": "2026-11-23T07:23:24.736Z"
+      }
+    }
+  ],
+  "address": {
+    "firstName": "Demo",
+    "lastName": "Reader",
+    "line1": "12, Lotus Apartments, MG Road",
+    "email": "demo@bookworm.com",
+    "city": "Pune",
+    "pin": "411001",
+    "countryCode": "+91",
+    "phone": "9876543210",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "payment": {
+    "mode": "UPI",
+    "detail": "demo@upi"
+  },
+  "pricing": {
+    "itemCount": 1,
+    "subtotal": 399,
+    "productDiscount": 39.9,
+    "productDiscountPercent": 10,
+    "tax": 43.09,
+    "shipping": 0,
+    "couponCode": null,
+    "couponDiscount": 0,
+    "pointsUsed": 0,
+    "total": 402.19
+  },
+  "pointsEarned": 0,
+  "status": "Placed",
+  "cancelledAt": null
+}]

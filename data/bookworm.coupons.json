@@ -1,0 +1,27 @@
+[{
+  "_id": "BOOKS10",
+  "code": "BOOKS10",
+  "description": "10% off (max ₹200)",
+  "percent": 10,
+  "flat": null,
+  "maxDiscount": 200,
+  "minOrder": 0
+},
+{
+  "_id": "WELCOME100",
+  "code": "WELCOME100",
+  "description": "₹100 off on orders above ₹300",
+  "percent": null,
+  "flat": 100,
+  "maxDiscount": null,
+  "minOrder": 300
+},
+{
+  "_id": "READMORE15",
+  "code": "READMORE15",
+  "description": "15% off (max ₹300) on orders above ₹700",
+  "percent": 15,
+  "flat": null,
+  "maxDiscount": 300,
+  "minOrder": 700
+}]

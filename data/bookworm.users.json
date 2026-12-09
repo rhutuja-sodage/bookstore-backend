@@ -1,0 +1,18 @@
+[{
+  "_id": "demo@bookworm.com",
+  "name": "Demo Reader",
+  "passwordHash": "$2b$12$zHJ3ZnABM.2eoQyx0L0Efuu6wo8u4pIc/Z0OCoS7PDrjORFJ/ysjW",
+  "giftPoints": 120,
+  "address": {
+    "firstName": "Demo",
+    "lastName": "Reader",
+    "line1": "12, Lotus Apartments, MG Road",
+    "email": "demo@bookworm.com",
+    "city": "Pune",
+    "pin": "411001",
+    "countryCode": "+91",
+    "phone": "9876543210",
+    "state": "Maharashtra",
+    "country": "India"
+  }
+}]
